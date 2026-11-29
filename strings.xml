@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lifestyle AI</string>
+    <string name="app_tagline">LIVE SMART • LOOK GREAT • BE HAPPY</string>
+    <string name="tab_home">Home</string>
+    <string name="tab_ai">AI</string>
+    <string name="tab_explore">Explore</string>
+    <string name="tab_profile">Profile</string>
+    <string name="ai_firebase_notice">Sample Preview — Live Gemini AI responses require enabling Firebase AI Logic.</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_hero_banner">Lifestyle AI atmosphere banner</string>
+    <string name="cd_ai_companion">AI companion illustration</string>
+    <string name="cd_fashion_studio">Fashion studio illustration</string>
+    <string name="cd_user_avatar">Profile photo</string>
+    <string name="cd_speak_response">Read response aloud</string>
+</resources>
